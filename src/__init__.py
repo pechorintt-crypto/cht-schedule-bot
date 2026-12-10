@@ -1,0 +1,1 @@
+"""CHK Schedule Bot package."""
